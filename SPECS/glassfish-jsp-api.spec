@@ -2,7 +2,7 @@
 
 Name:       glassfish-jsp-api
 Version:    2.3.3
-Release:    2%{?dist}
+Release:    3%{?dist}
 Summary:    Glassfish J2EE JSP API specification
 License:    (CDDL-1.1 or GPLv2 with exceptions) and ASL 2.0
 
@@ -67,6 +67,9 @@ popd
 
 
 %changelog
+* Fri Jul 10 2020 Jiri Vanek <jvanek@redhat.com> - 2.3.3-3
+- Rebuilt for JDK-11, see https://fedoraproject.org/wiki/Changes/Java11
+
 * Tue Jan 28 2020 Fedora Release Engineering <releng@fedoraproject.org> - 2.3.3-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_32_Mass_Rebuild
 
